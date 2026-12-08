@@ -10,7 +10,12 @@ function onupdate
                 set $target $$target $arg
         end
     end
-    set -l main $files[1]
+    set -l main
+    if not set -q cmd[1]
+        set cmd $files[1]
+    else
+        set main $files[1]
+    end
     while inotifywait $files
         $cmd $main
     end
