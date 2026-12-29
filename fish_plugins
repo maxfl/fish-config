@@ -4,7 +4,6 @@ oh-my-fish/plugin-direnv
 ~/.config/fish/packages_local/setlist
 bergercookie/plugin-gi
 ~/.config/fish/packages_local/cmake_helpers
-~/.config/fish/packages_local/official_fixed
 ~/.config/fish/packages_local/load_commandline
 jorgebucaran/replay.fish
 janw/dotenv.fish
